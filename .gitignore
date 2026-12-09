@@ -1,0 +1,52 @@
+﻿# Dart e Pub
+.dart_tool/
+.pub-cache/
+.pub/
+.packages
+coverage/
+**/doc/api/
+
+# Saídas de compilação do Flutter
+/build/
+/android/app/build/
+/android/.gradle/
+/ios/Flutter/Generated.xcconfig
+/ios/Flutter/flutter_export_environment.sh
+/ios/Flutter/ephemeral/
+/ios/Flutter/.last_build_id
+/linux/flutter/ephemeral/
+/macos/Flutter/ephemeral/
+/windows/flutter/ephemeral/
+
+# Arquivos gerados por plugins do Flutter
+.flutter-plugins
+.flutter-plugins-dependencies
+migrate_working_dir/
+
+# Configurações locais e artefatos de compilação Android
+/android/local.properties
+*.jks
+*.keystore
+*.hprof
+*.class
+
+# Símbolos de depuração e arquivos de mapeamento
+app.*.symbols
+app.*.map.json
+
+# Editores e IDEs
+.idea/
+*.iml
+*.ipr
+*.iws
+.vscode/
+.history/
+.buildlog/
+
+# Arquivos do sistema operacional
+.DS_Store
+Thumbs.db
+
+# Scaffold Flutter duplicado; o app principal está na raiz
+/catalogo_produtos/
+

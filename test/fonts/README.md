@@ -1,0 +1,1 @@
+This directory contains the Material Icons font used by screenshot tests. It was copied from the Flutter SDK. Material Icons by Google are licensed under CC BY 4.0; see `MaterialIcons-LICENSE.txt`. Roboto is loaded from the app's assets under `assets/fonts/`.
